@@ -1,4 +1,4 @@
-package com.inworking.cloudflaremanager
+Enter file contents herepackage com.inworking.cloudflaremanager
 
 import android.app.Activity
 import android.os.Bundle
@@ -128,7 +128,7 @@ class MainActivity : Activity() {
     private fun field(hintText: String, password: Boolean = false) = EditText(this).apply {
         hint = hintText
         textSize = 15f
-        singleLine = true
+        setSingleLine(true)
         if (password) inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
         else inputType = android.text.InputType.TYPE_CLASS_TEXT
         setPadding(12, 8, 12, 8)
