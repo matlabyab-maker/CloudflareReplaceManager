@@ -1,0 +1,18 @@
+CLOUDFLARE REPLACE MANAGER — VERSION 1.0
+Implemented:
+- Cloudflare connection form (Account ID, Worker name, API Token).
+- Connect checks an existing Worker through Cloudflare API.
+- Select exactly index.js from Android storage.
+- Replace uploads the module source using Cloudflare Workers content upload API.
+- API token is stored encrypted with Android Keystore AES-GCM.
+- No DNS, GitHub, folder manager, or Secrets manager.
+
+Not yet verified:
+- Android assembleDebug was not run in this environment (Gradle is unavailable).
+- Live Cloudflare connection and replacement have not been tested with the user's account.
+- Test on a non-critical Worker first and keep an external backup of index.js.
+
+Required Cloudflare token permission:
+- Account > Workers Scripts > Read and Account > Workers Scripts > Write
+
+Project is independent from InWorking app and other repositories.
